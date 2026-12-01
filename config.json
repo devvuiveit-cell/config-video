@@ -1,8 +1,8 @@
 {
-  "version": "1.1.39",
-  "notes": "Tao Anh/Video: chon nhieu anh + 1 prompt = moi anh mot dong dung chung prompt (Lap 1 prompt cho moi anh).",
-  "url": "data/085f1c0649a4307de8f0.bin",
-  "sha256": "b13fce402e767269e53e8b40d8b9e33eec63a7c4341dd8e487c7b33770e8769b",
-  "size": 26238464,
-  "signature": "MEQCIATJUuW+AalOffTqclbCCu9ldmBlAcY+Y19XW809FprjAiBYsJ/YL7lNN9u9tqHX8XX0oDxf6YY1iEtewhheTEKjYA=="
+  "version": "1.1.40",
+  "notes": "Tao video on dinh hon; them Kho proxy xoay vong; So tac vu chay cung luc toi 20.",
+  "url": "data/275de3fd402bef2d16a1.bin",
+  "sha256": "480ff8f90dc591bb5bbf3335148c40e4ffc6394dc0a73ab19a53ba49074d9151",
+  "size": 26335744,
+  "signature": "MEUCIQCOUmK3yfW1RxPCXgkyE7bWQpAj9OgZ4QDHWuvaBcFtUgIgGSY9KxAii8ki88b8sDUGlk/+5QtKsrqgm0B9Ve019EE="
 }
