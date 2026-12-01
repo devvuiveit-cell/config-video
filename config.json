@@ -1,8 +1,8 @@
 {
-  "version": "1.1.38",
-  "notes": "Video Aff chinh thuc: dan link Shopee tu lay du lieu + anh, mau POV thoi trang, xuat 1080/2K/4K.",
-  "url": "data/9ac002a62cdce83ffbd9.bin",
-  "sha256": "290bb13e8107bf6e270a710896077a5ea2c04cc7c5be69a51eb41627a7d9a0dd",
-  "size": 26239488,
-  "signature": "MEUCICQsV81uyVzdeK74RU4JxxnWfHNr3IFIDJ13o6oCuYiWAiEAhElPghB4wz3MDI8gx+aik0rWIuRZeQFYX6ZWzKio0Gg="
+  "version": "1.1.39",
+  "notes": "Tao Anh/Video: chon nhieu anh + 1 prompt = moi anh mot dong dung chung prompt (Lap 1 prompt cho moi anh).",
+  "url": "data/085f1c0649a4307de8f0.bin",
+  "sha256": "b13fce402e767269e53e8b40d8b9e33eec63a7c4341dd8e487c7b33770e8769b",
+  "size": 26238464,
+  "signature": "MEQCIATJUuW+AalOffTqclbCCu9ldmBlAcY+Y19XW809FprjAiBYsJ/YL7lNN9u9tqHX8XX0oDxf6YY1iEtewhheTEKjYA=="
 }
