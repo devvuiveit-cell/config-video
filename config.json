@@ -1,8 +1,8 @@
 {
-  "version": "1.1.40",
-  "notes": "Tao video on dinh hon; them Kho proxy xoay vong; So tac vu chay cung luc toi 20.",
-  "url": "data/275de3fd402bef2d16a1.bin",
-  "sha256": "480ff8f90dc591bb5bbf3335148c40e4ffc6394dc0a73ab19a53ba49074d9151",
-  "size": 26335744,
-  "signature": "MEUCIQCOUmK3yfW1RxPCXgkyE7bWQpAj9OgZ4QDHWuvaBcFtUgIgGSY9KxAii8ki88b8sDUGlk/+5QtKsrqgm0B9Ve019EE="
+  "version": "1.1.41",
+  "notes": "Xem log ngay trong app; tao video dang tin hon; chay lai 1 dong khong keo ca tab; bao loi proxy ro hon",
+  "url": "data/d830fbc3198f8c4c4f99.bin",
+  "sha256": "4c9085089dd808033aeb243c76362f79269408f3ae8e83588a791d3e6ec5b78d",
+  "size": 26446848,
+  "signature": "MEQCIGztkpleBNOarg5AdOuYpd+KWPhTi8dimFZ2G6sRHkdyAiBhywfictuXsosc/9L6F02cvOTT+aTiBf5ECWf3Fg5x2g=="
 }
