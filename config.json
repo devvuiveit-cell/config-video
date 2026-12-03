@@ -1,8 +1,8 @@
 {
-  "version": "1.1.46",
-  "notes": "Dat lai tren Muse cho NHIEU tai khoan cung luc; het bao 'tai khoan dang chay ngam' khi khong co tac vu (tu don trinh duyet con sot sau tao video/OTP/gan proxy roi mo luon); nut Dong trinh duyet doi thanh 'Dong / go ket trinh duyet' va noi bat hon.",
-  "url": "data/a82e1ac327363a6e1e04.bin",
-  "sha256": "de10ff579f39c156c58245fcd2ed0526cafe94cd515f28d3881c8ba8fa86f35d",
-  "size": 26704384,
-  "signature": "MEYCIQDQ3SoXBjy3x1VpjZfNae/f6Zgcjy2cFl38jR3kf3LD7wIhALP8ED3up5ndex+VORgNOYYJNVLGIFJBGRHoAZKln+6t"
+  "version": "1.1.47",
+  "notes": "Sua loi tao video/anh bao Da xay ra loi / khong co thong tin may ao: tool CHO muse.ai cap may ao xong moi tao, va lam moi ket noi dung cach.",
+  "url": "data/b2a3ba4e20032d5d8d0b.bin",
+  "sha256": "89b7401af567ae93adfa52f070b31c6396178590d579d730e83b30c70535c305",
+  "size": 26705408,
+  "signature": "MEQCIHNuAE3DMvD9T9+46KctmM3p+DWkmHNGuLe7wn+enxtzAiA5K/DZPCr2+kX8zcXbC5GBNkGEwZQrTr5eUv/0yu3+qg=="
 }
