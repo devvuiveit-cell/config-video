@@ -1,8 +1,8 @@
 {
-  "version": "1.1.43",
-  "notes": "Mặc định dùng múi giờ US (New York) khi tạo video cho khớp proxy Mỹ/Canada; ai đã chọn múi giờ riêng vẫn giữ nguyen.",
-  "url": "data/c5aa758a7737cfb34285.bin",
-  "sha256": "73999425b2bff3e0c1ab11d96783aeb87571bee47073c2c19d35ef6eb28063ad",
-  "size": 26461184,
-  "signature": "MEUCIQDO8jWYR29ZYhTla+EShXO49QYOSvTMW6PYO3xz5G3b4QIgJppVaSua+ufSJ6jkJre3iMIVSkRKtV0RFjE0wkKiOGM="
+  "version": "1.1.44",
+  "notes": "Thêm Đặt lại tài khoản trên Muse (xoá sạch dữ liệu, không mất đăng nhập); tài khoản bị chặn tạo video tự tắt để không chạy lỗi liên tục; trạng thái tài khoản ghi rõ lý do (hết lượt 24h, bị chặn tạo video, hết phiên...); tự dùng proxy từ Kho khi tài khoản chưa gán; cảnh báo khi chưa có proxy.",
+  "url": "data/9afaec82ed23fa5ddd3d.bin",
+  "sha256": "e6e725c5d737b74682ad4c94fd7c796455877b55c0a003f80c34e93e2a74a0f3",
+  "size": 26639360,
+  "signature": "MEYCIQCvYbenoOv2KI6cwKWdXRsMTqiFb5CmNGVLyu3zg7wp9QIhAIje0NhZRC91U2GKrXXxcse4wMigHave7ubPgU3mUmSg"
 }
