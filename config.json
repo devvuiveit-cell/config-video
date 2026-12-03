@@ -1,8 +1,8 @@
 {
-  "version": "1.1.47",
-  "notes": "Sua loi tao video/anh bao Da xay ra loi / khong co thong tin may ao: tool CHO muse.ai cap may ao xong moi tao, va lam moi ket noi dung cach.",
-  "url": "data/b2a3ba4e20032d5d8d0b.bin",
-  "sha256": "89b7401af567ae93adfa52f070b31c6396178590d579d730e83b30c70535c305",
-  "size": 26705408,
-  "signature": "MEQCIHNuAE3DMvD9T9+46KctmM3p+DWkmHNGuLe7wn+enxtzAiA5K/DZPCr2+kX8zcXbC5GBNkGEwZQrTr5eUv/0yu3+qg=="
+  "version": "1.1.48",
+  "notes": "Sua loi tao video/anh bao Da xay ra loi: muse.ai doi cach ket noi, tool da cap nhat theo nen tao video/anh lai binh thuong du account van song.",
+  "url": "data/97b08eef114515a80f60.bin",
+  "sha256": "de00e71c541e354f14894c3dbaa72055921ed95bb82202ef927924f5a1448f01",
+  "size": 26762240,
+  "signature": "MEQCIGvFt/2+PvJDfzlwe4087rdHpyhp0ZUF2NjRqdbYjf6mAiAE5f8t2BQCDF1rZaY1MnyD96rn35T3nlnx5dDcwqvZKA=="
 }
