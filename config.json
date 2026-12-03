@@ -1,8 +1,8 @@
 {
-  "version": "1.1.48",
-  "notes": "Sua loi tao video/anh bao Da xay ra loi: muse.ai doi cach ket noi, tool da cap nhat theo nen tao video/anh lai binh thuong du account van song.",
-  "url": "data/97b08eef114515a80f60.bin",
-  "sha256": "de00e71c541e354f14894c3dbaa72055921ed95bb82202ef927924f5a1448f01",
-  "size": 26762240,
-  "signature": "MEQCIGvFt/2+PvJDfzlwe4087rdHpyhp0ZUF2NjRqdbYjf6mAiAE5f8t2BQCDF1rZaY1MnyD96rn35T3nlnx5dDcwqvZKA=="
+  "version": "1.1.49",
+  "notes": "Proxy & múi giờ: bật lại Gỡ proxy / Kiểm proxy / Đổi múi giờ; gỡ proxy trả tài khoản về IP máy và giờ máy; thêm múi giờ Mỹ (New York/Atlanta, Chicago, Denver, Los Angeles); cài mới mặc định không đổi múi giờ; đổi proxy hoặc múi giờ tự đóng trình duyệt để nhận cài đặt mới; trình duyệt đi proxy báo múi giờ và ngôn ngữ khớp proxy ổn định hơn.",
+  "url": "data/73f017ef9e5fec5c3071.bin",
+  "sha256": "0ae2be0e0642b4ff25c93eb8660998d62e6cd24dd6a40a645029739fc045faa4",
+  "size": 26871808,
+  "signature": "MEUCIAUPSI9h+xM7Ms82NRVAgpr4yq8RDRveBPi2pqcC4YpnAiEApQgGFfp/Ab9+tWZdvfhWhhxBDOxMyk7CeYEFodfCTdI="
 }
