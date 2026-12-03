@@ -1,8 +1,8 @@
 {
-  "version": "1.1.44",
-  "notes": "Thêm Đặt lại tài khoản trên Muse (xoá sạch dữ liệu, không mất đăng nhập); tài khoản bị chặn tạo video tự tắt để không chạy lỗi liên tục; trạng thái tài khoản ghi rõ lý do (hết lượt 24h, bị chặn tạo video, hết phiên...); tự dùng proxy từ Kho khi tài khoản chưa gán; cảnh báo khi chưa có proxy.",
-  "url": "data/9afaec82ed23fa5ddd3d.bin",
-  "sha256": "e6e725c5d737b74682ad4c94fd7c796455877b55c0a003f80c34e93e2a74a0f3",
-  "size": 26639360,
-  "signature": "MEYCIQCvYbenoOv2KI6cwKWdXRsMTqiFb5CmNGVLyu3zg7wp9QIhAIje0NhZRC91U2GKrXXxcse4wMigHave7ubPgU3mUmSg"
+  "version": "1.1.45",
+  "notes": "Them Xoa cache va Xoa cookie (dang nhap lai) cho tai khoan - don tai khoan bi ket/loi hien thi; o Kho proxy luon hien de de xoa; sua Kiem proxy bao nham khong ket noi voi proxy chan trang xem IP; chan WebRTC lo IP that khi di proxy.",
+  "url": "data/2e202df290f510ea7e9a.bin",
+  "sha256": "9b148556e24458a6e9efbfdbd31e7358e64cee4b4eab0dc34beea66e87be304f",
+  "size": 26696704,
+  "signature": "MEQCICNUhaNWwNsNYL5H/LUgv+c8zK+ndDonvEjxF2qckT09AiBQWc+i+tKwXMfrltlIgyXdKP+aTvLWF05x/CjZasBTqQ=="
 }
