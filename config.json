@@ -1,8 +1,8 @@
 {
-  "version": "1.1.45",
-  "notes": "Them Xoa cache va Xoa cookie (dang nhap lai) cho tai khoan - don tai khoan bi ket/loi hien thi; o Kho proxy luon hien de de xoa; sua Kiem proxy bao nham khong ket noi voi proxy chan trang xem IP; chan WebRTC lo IP that khi di proxy.",
-  "url": "data/2e202df290f510ea7e9a.bin",
-  "sha256": "9b148556e24458a6e9efbfdbd31e7358e64cee4b4eab0dc34beea66e87be304f",
-  "size": 26696704,
-  "signature": "MEQCICNUhaNWwNsNYL5H/LUgv+c8zK+ndDonvEjxF2qckT09AiBQWc+i+tKwXMfrltlIgyXdKP+aTvLWF05x/CjZasBTqQ=="
+  "version": "1.1.46",
+  "notes": "Dat lai tren Muse cho NHIEU tai khoan cung luc; het bao 'tai khoan dang chay ngam' khi khong co tac vu (tu don trinh duyet con sot sau tao video/OTP/gan proxy roi mo luon); nut Dong trinh duyet doi thanh 'Dong / go ket trinh duyet' va noi bat hon.",
+  "url": "data/a82e1ac327363a6e1e04.bin",
+  "sha256": "de10ff579f39c156c58245fcd2ed0526cafe94cd515f28d3881c8ba8fa86f35d",
+  "size": 26704384,
+  "signature": "MEYCIQDQ3SoXBjy3x1VpjZfNae/f6Zgcjy2cFl38jR3kf3LD7wIhALP8ED3up5ndex+VORgNOYYJNVLGIFJBGRHoAZKln+6t"
 }
