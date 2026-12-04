@@ -1,8 +1,8 @@
 {
-  "version": "1.1.50",
-  "notes": "Không gán proxy vẫn bấm Bắt đầu tạo video được (dành cho máy bật VPN ra nước ngoài); tool chỉ cảnh báo nếu máy đang ra IP Việt Nam.",
-  "url": "data/d2903fba2dc682b8d9b0.bin",
-  "sha256": "809635f4eb12826d9a391dc724fed0732a155919bd4ead775df66bb7ed211d43",
-  "size": 26872832,
-  "signature": "MEQCIGncuHdhhN06i8AJH/cnGX2qJekFyP7qdC0WEnEbRBSWAiBmr1iTEofegsweAINbbiSpfeFOOcqo1U9hbKnk0sxt3Q=="
+  "version": "1.1.51",
+  "notes": "Trợ lý AI và API tạo video/ảnh ổn định hơn: tài khoản gặp lỗi phiên được tự lấy lại phiên (không còn rớt khỏi danh sách Sống); job gặp lỗi do tài khoản tự chuyển sang tài khoản khác chạy tiếp.",
+  "url": "data/e69fc10781e352d5ca64.bin",
+  "sha256": "e7334fd61bd6eec0462d8b3c3c20106ff30460e195639308aa13aa7fcad97e82",
+  "size": 26931712,
+  "signature": "MEUCIQDvr0nxT1qr/X5GXZ9gwZ/PUskxT9R1/u8hIL5PEN7u1QIgfyNYz+7S5IkI3z8KK2NgdLaiNUtrRHwpSB8k5nAzyYg="
 }
