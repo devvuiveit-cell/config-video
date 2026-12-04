@@ -1,8 +1,8 @@
 {
-  "version": "1.1.51",
-  "notes": "Trợ lý AI và API tạo video/ảnh ổn định hơn: tài khoản gặp lỗi phiên được tự lấy lại phiên (không còn rớt khỏi danh sách Sống); job gặp lỗi do tài khoản tự chuyển sang tài khoản khác chạy tiếp.",
-  "url": "data/e69fc10781e352d5ca64.bin",
-  "sha256": "e7334fd61bd6eec0462d8b3c3c20106ff30460e195639308aa13aa7fcad97e82",
-  "size": 26931712,
-  "signature": "MEUCIQDvr0nxT1qr/X5GXZ9gwZ/PUskxT9R1/u8hIL5PEN7u1QIgfyNYz+7S5IkI3z8KK2NgdLaiNUtrRHwpSB8k5nAzyYg="
+  "version": "1.1.52",
+  "notes": "Sửa lỗi chạy nhiều tài khoản / nhiều luồng: tài khoản tạo được lượt đầu nhưng lượt sau (hoặc khi mở trình duyệt) báo 'Đã xảy ra lỗi' / 'Hết phiên' (lỗi từ bản 1.1.47). Tài khoản đã dính lỗi: Đặt lại trên Muse một lần. Nhật ký ghi rõ lý do khi Muse từ chối tài khoản.",
+  "url": "data/dacfbb1f1706c303b9bc.bin",
+  "sha256": "15f092faca82d29183e6c698f562b7247fa69223b1ac4f00269a599d6ed13f23",
+  "size": 26907648,
+  "signature": "MEUCIQCZxXpbcBwJ9mn38LaamXTrQ+zW58xmwjHXY9vuzcLSgQIgFqF9ttwQ6Q/Gl41p57GZDHwI3ctR5N0pLdvXCebaPXo="
 }
