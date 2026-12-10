@@ -1,8 +1,8 @@
 {
-  "version": "1.1.52",
-  "notes": "Sửa lỗi chạy nhiều tài khoản / nhiều luồng: tài khoản tạo được lượt đầu nhưng lượt sau (hoặc khi mở trình duyệt) báo 'Đã xảy ra lỗi' / 'Hết phiên' (lỗi từ bản 1.1.47). Tài khoản đã dính lỗi: Đặt lại trên Muse một lần. Nhật ký ghi rõ lý do khi Muse từ chối tài khoản.",
-  "url": "data/dacfbb1f1706c303b9bc.bin",
-  "sha256": "15f092faca82d29183e6c698f562b7247fa69223b1ac4f00269a599d6ed13f23",
-  "size": 26907648,
-  "signature": "MEUCIQCZxXpbcBwJ9mn38LaamXTrQ+zW58xmwjHXY9vuzcLSgQIgFqF9ttwQ6Q/Gl41p57GZDHwI3ctR5N0pLdvXCebaPXo="
+  "version": "1.1.53",
+  "notes": "Xem credit còn lại của từng tài khoản (tab Tài khoản: cột Credit, hoặc chuột phải → Kiểm tra credit). Cải thiện kết nối khi tạo video / ảnh và khi mở trình duyệt. Danh sách tài khoản hiện đầy đủ proxy.",
+  "url": "data/00e2dcc89bfd96589b83.bin",
+  "sha256": "6a684f04d4d1520139abbbdd8db88516ad84c053884c25a21f9b594c5ffe940f",
+  "size": 33333760,
+  "signature": "MEUCIFghHGC3u7ze3DFo/kEdivi7hVvqjI95Ymekgutfh4i6AiEAhz53OhV74DF2Tt3Mn6jvFWLByMdXwpaSpaezoDhawpQ="
 }
