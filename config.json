@@ -1,8 +1,8 @@
 {
-  "version": "1.1.53",
-  "notes": "Xem credit còn lại của từng tài khoản (tab Tài khoản: cột Credit, hoặc chuột phải → Kiểm tra credit). Cải thiện kết nối khi tạo video / ảnh và khi mở trình duyệt. Danh sách tài khoản hiện đầy đủ proxy.",
-  "url": "data/00e2dcc89bfd96589b83.bin",
-  "sha256": "6a684f04d4d1520139abbbdd8db88516ad84c053884c25a21f9b594c5ffe940f",
-  "size": 33333760,
-  "signature": "MEUCIFghHGC3u7ze3DFo/kEdivi7hVvqjI95Ymekgutfh4i6AiEAhz53OhV74DF2Tt3Mn6jvFWLByMdXwpaSpaezoDhawpQ="
+  "version": "1.1.54",
+  "notes": "Sửa lỗi video sai lời thoại, sai nhân vật khi dùng ảnh đính kèm.",
+  "url": "data/0c6e9e0676958646ec61.bin",
+  "sha256": "fe99cdb7327eb88c45384a36d1ec5c7f6706a25fee49537be8c5b94e7b051f02",
+  "size": 33404416,
+  "signature": "MEUCIQCUt7CV7vM3bCRXWQH7g1+ZZZIulqBE8zW0ojuz7NeV7QIgGDf5DkA2g31p+Hfy6Nqj+DZpUMspQmC3hBj1ldUnjdk="
 }
