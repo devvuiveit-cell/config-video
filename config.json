@@ -1,8 +1,8 @@
 {
-  "version": "1.1.54",
-  "notes": "Sửa lỗi video sai lời thoại, sai nhân vật khi dùng ảnh đính kèm.",
-  "url": "data/0c6e9e0676958646ec61.bin",
-  "sha256": "fe99cdb7327eb88c45384a36d1ec5c7f6706a25fee49537be8c5b94e7b051f02",
-  "size": 33404416,
-  "signature": "MEUCIQCUt7CV7vM3bCRXWQH7g1+ZZZIulqBE8zW0ojuz7NeV7QIgGDf5DkA2g31p+Hfy6Nqj+DZpUMspQmC3hBj1ldUnjdk="
+  "version": "1.1.55",
+  "notes": "- Video đã tạo xong mà tải về lỗi: tool tải lại chính video đó, KHÔNG tạo lại nên không tốn thêm lượt.\n- Video đã tạo được tải về bằng mạng máy nên nhanh hơn nhiều (tạo video vẫn đi proxy). Bật/tắt ở Cài đặt trình duyệt.\n- Tài khoản hết credit tự nghỉ tới khi Muse hồi hạn mức, các dòng chuyển ngay sang tài khoản khác.\n- Tài khoản bị Muse khoá hiện rõ Bị",
+  "url": "data/54836cf46c2cb423c779.bin",
+  "sha256": "a3e68e20cdcb673de43ed654df8df8b4dab3b11bdb35e01cfe2aa0eb70fa0227",
+  "size": 33412608,
+  "signature": "MEYCIQD4KXj8Zbe0y+/xFrKCE6YG2HG9cqeEDkClTEqp/0dnMgIhAOC23H8otETCNIM0fFYEP/VOue7QhewO6JwwJB19QxWF"
 }
