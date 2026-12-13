@@ -1,8 +1,8 @@
 {
-  "version": "1.1.55",
-  "notes": "- Video đã tạo xong mà tải về lỗi: tool tải lại chính video đó, KHÔNG tạo lại nên không tốn thêm lượt.\n- Video đã tạo được tải về bằng mạng máy nên nhanh hơn nhiều (tạo video vẫn đi proxy). Bật/tắt ở Cài đặt trình duyệt.\n- Tài khoản hết credit tự nghỉ tới khi Muse hồi hạn mức, các dòng chuyển ngay sang tài khoản khác.\n- Tài khoản bị Muse khoá hiện rõ Bị",
-  "url": "data/54836cf46c2cb423c779.bin",
-  "sha256": "a3e68e20cdcb673de43ed654df8df8b4dab3b11bdb35e01cfe2aa0eb70fa0227",
-  "size": 33412608,
-  "signature": "MEYCIQD4KXj8Zbe0y+/xFrKCE6YG2HG9cqeEDkClTEqp/0dnMgIhAOC23H8otETCNIM0fFYEP/VOue7QhewO6JwwJB19QxWF"
+  "version": "1.1.56",
+  "notes": "Tài khoản hết credit tự tắt, tự bật lại khi Muse hồi hạn mức; cột Credit hiện rõ khi đang dùng token mua thêm; dòng hạn cookie ghi rõ.",
+  "url": "data/93bcbe2ed2c987323ddc.bin",
+  "sha256": "b0c0ab44118a6bbc0ed3b8439e68c0c3a2eb03f1d6b29f8a9c122e798693544d",
+  "size": 33416704,
+  "signature": "MEUCIE09V5Jqz6nhNhCRppfsCaiFDvExXJYF49q0WvEg69DZAiEA2w5kMZgq1kq67/jd9sHKC9bS74Z+h0aRQxMIvRPqePs="
 }
