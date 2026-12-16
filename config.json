@@ -1,8 +1,8 @@
 {
-  "version": "1.1.56",
-  "notes": "Tài khoản hết credit tự tắt, tự bật lại khi Muse hồi hạn mức; cột Credit hiện rõ khi đang dùng token mua thêm; dòng hạn cookie ghi rõ.",
-  "url": "data/93bcbe2ed2c987323ddc.bin",
-  "sha256": "b0c0ab44118a6bbc0ed3b8439e68c0c3a2eb03f1d6b29f8a9c122e798693544d",
-  "size": 33416704,
-  "signature": "MEUCIE09V5Jqz6nhNhCRppfsCaiFDvExXJYF49q0WvEg69DZAiEA2w5kMZgq1kq67/jd9sHKC9bS74Z+h0aRQxMIvRPqePs="
+  "version": "1.1.57",
+  "notes": "Tài khoản chạm giới hạn tuần của Muse tự nghỉ và chuyển dòng sang tài khoản khác; hết 7 ngày tự chạy lại.",
+  "url": "data/e814d6e2628f2ff9c6e6.bin",
+  "sha256": "fd31e11dedbea122f01bb19b3e3c338058ba1e938db6a9e8c83a61cba644d9c5",
+  "size": 33568768,
+  "signature": "MEUCIQCjarSxOMXelKMfX+gVrNF6pGY4pgcemVT9lGKdI1mNwgIgZ3l1xFZXSsUzzbdLCECKanJiZIY3BH/hyHn9EWSnQ3w="
 }
