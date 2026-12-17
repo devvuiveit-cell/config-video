@@ -1,8 +1,8 @@
 {
-  "version": "1.1.58",
-  "notes": "Sua loi canh video 'dang dung' khong ra o Video Aff & Kich ban->Video: khi Muse bao 'dang tao, se gui' thi cho dung canh do thay vi bat tao lai; them tran gio va tu nha tai khoan.",
-  "url": "data/2f8d665db2f532ae356c.bin",
-  "sha256": "c9f9d3accc2001380a9a2b64a5932ee88ce6f9f5afe14242bb6e537c4fb3575e",
-  "size": 33720320,
-  "signature": "MEUCIQDFbxC9Ak8pGyYCHTP+2ebKNHrE+nZCTJFVmAOzh8zf9wIgZIF/YagY6AHlV1yoL8Y0KuguEz6QEkMPwB3l+HNUYqQ="
+  "version": "1.1.59",
+  "notes": "Chạm giới hạn tuần: nhận đúng, tắt tài khoản ngay (hết dội hàng đợi)",
+  "url": "data/871b85cb1bcfa2637e9e.bin",
+  "sha256": "9a456166503447441aeb015139841cad41607b99fa33a91093e9a69f1fa336fd",
+  "size": 33727488,
+  "signature": "MEYCIQD5JyhQioMmG9A4+rOgdU0Yb9aois1On6y4IKSi9ZEhtAIhAMaUTDw++R3wUOXV1riC5vhl4XdsiTUnLS1pK9eFjqeP"
 }
