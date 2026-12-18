@@ -1,8 +1,8 @@
 {
-  "version": "1.1.59",
-  "notes": "Chạm giới hạn tuần: nhận đúng, tắt tài khoản ngay (hết dội hàng đợi)",
-  "url": "data/871b85cb1bcfa2637e9e.bin",
-  "sha256": "9a456166503447441aeb015139841cad41607b99fa33a91093e9a69f1fa336fd",
-  "size": 33727488,
-  "signature": "MEYCIQD5JyhQioMmG9A4+rOgdU0Yb9aois1On6y4IKSi9ZEhtAIhAMaUTDw++R3wUOXV1riC5vhl4XdsiTUnLS1pK9eFjqeP"
+  "version": "1.1.61",
+  "notes": "Sửa lỗi video ra 'slide' (ảnh tĩnh) với video dài hoặc nhiều ảnh tham chiếu — nay luôn tạo video chuyển động thật (áp dụng cho Hàng đợi tác vụ, Video Aff, Kịch bản → Video). Sửa lỗi báo nhầm 'không tạo được video' khi Muse đang tạo — nay tự chờ tới khi xong. Bổ sung tài liệu API tạo video/ảnh từ ảnh tham chiếu.",
+  "url": "data/f620d29950394a286643.bin",
+  "sha256": "a47a85663a047ae0ae56aef5e866a368db3737d836e5b59b2ff2e8ea9dfd297b",
+  "size": 38377984,
+  "signature": "MEUCIAGsVPwRZoLKgotGe3AeE/osvHgrjawBnL+KF01+hsJrAiEAlw4cN/5z6aUf71EvndWzUO6MKVvJKgi4CObtx9nutqw="
 }
