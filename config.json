@@ -1,8 +1,8 @@
 {
-  "version": "1.1.62",
-  "notes": "Video Aff: mỗi video gộp tạo trong 1 dự án duy nhất (1 lần render 30s), đỡ bị giới hạn tuần của Muse. Bổ sung tài liệu tích hợp qua REST API.",
-  "url": "data/6daf57c5cd9480184beb.bin",
-  "sha256": "cb7d10c75c79c2e3c18e8d3575b566f24f1cf9cdf0bd1dc36dc0433dadc21bf7",
-  "size": 38448640,
-  "signature": "MEUCIQC7Ry8EucNl5uPc8BhAFKWw3IzSBOOjV2nZge2xAe0NuAIgbxir78TCuulKCR85vAwAjc+sRCrp8ZiGReU6JjOdUMI="
+  "version": "1.1.63",
+  "notes": "Sửa lỗi báo nhầm 'Muse không tạo video dù đã yêu cầu 2 lần' khi Muse đang dựng video (câu 'Creating it now…') — nay tool nán chờ bắt đúng video, không báo lỗi oan.",
+  "url": "data/f47641e0679335d3d99a.bin",
+  "sha256": "30dce1327492ac4740d76c27f2d2a85b9b0546dda0f1e1c48cc545dedbc2f84e",
+  "size": 38447104,
+  "signature": "MEQCIBUguwb4U5OYtEzwFpAbdcx100W6dVob4xaTLgTgHVQ6AiBH10A0XrqAlKuZ43h/ZsZfnKVhVAleUoFPK64dW3fZrw=="
 }
