@@ -1,8 +1,8 @@
 {
-  "version": "1.1.61",
-  "notes": "Sửa lỗi video ra 'slide' (ảnh tĩnh) với video dài hoặc nhiều ảnh tham chiếu — nay luôn tạo video chuyển động thật (áp dụng cho Hàng đợi tác vụ, Video Aff, Kịch bản → Video). Sửa lỗi báo nhầm 'không tạo được video' khi Muse đang tạo — nay tự chờ tới khi xong. Bổ sung tài liệu API tạo video/ảnh từ ảnh tham chiếu.",
-  "url": "data/f620d29950394a286643.bin",
-  "sha256": "a47a85663a047ae0ae56aef5e866a368db3737d836e5b59b2ff2e8ea9dfd297b",
-  "size": 38377984,
-  "signature": "MEUCIAGsVPwRZoLKgotGe3AeE/osvHgrjawBnL+KF01+hsJrAiEAlw4cN/5z6aUf71EvndWzUO6MKVvJKgi4CObtx9nutqw="
+  "version": "1.1.62",
+  "notes": "Video Aff: mỗi video gộp tạo trong 1 dự án duy nhất (1 lần render 30s), đỡ bị giới hạn tuần của Muse. Bổ sung tài liệu tích hợp qua REST API.",
+  "url": "data/6daf57c5cd9480184beb.bin",
+  "sha256": "cb7d10c75c79c2e3c18e8d3575b566f24f1cf9cdf0bd1dc36dc0433dadc21bf7",
+  "size": 38448640,
+  "signature": "MEUCIQC7Ry8EucNl5uPc8BhAFKWw3IzSBOOjV2nZge2xAe0NuAIgbxir78TCuulKCR85vAwAjc+sRCrp8ZiGReU6JjOdUMI="
 }
