@@ -1,8 +1,8 @@
 {
-  "version": "1.1.63",
-  "notes": "Sửa lỗi báo nhầm 'Muse không tạo video dù đã yêu cầu 2 lần' khi Muse đang dựng video (câu 'Creating it now…') — nay tool nán chờ bắt đúng video, không báo lỗi oan.",
-  "url": "data/f47641e0679335d3d99a.bin",
-  "sha256": "30dce1327492ac4740d76c27f2d2a85b9b0546dda0f1e1c48cc545dedbc2f84e",
-  "size": 38447104,
-  "signature": "MEQCIBUguwb4U5OYtEzwFpAbdcx100W6dVob4xaTLgTgHVQ6AiBH10A0XrqAlKuZ43h/ZsZfnKVhVAleUoFPK64dW3fZrw=="
+  "version": "1.1.64",
+  "notes": "Thêm thống kê số máy đang trực tuyến (Google Analytics) — chỉ gửi mã máy ẩn danh và phiên bản, không gửi thông tin tài khoản.",
+  "url": "data/5682a79df968f50dfbb1.bin",
+  "sha256": "f247686d59b0d678e7ba06380b63b778577ddcbf679af8204574d00fbb08bb29",
+  "size": 38445568,
+  "signature": "MEUCIQCLYu/Kv49lqwtQLNVKWpGaN0gj21Jr41ViaRqWgTJLXgIgCcVCSEmzJi5qZFMNdlRhMD4VPM9i5aNYBre05FCDMsI="
 }
