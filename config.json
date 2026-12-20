@@ -1,8 +1,8 @@
 {
-  "version": "1.1.64",
-  "notes": "Thêm thống kê số máy đang trực tuyến (Google Analytics) — chỉ gửi mã máy ẩn danh và phiên bản, không gửi thông tin tài khoản.",
-  "url": "data/5682a79df968f50dfbb1.bin",
-  "sha256": "f247686d59b0d678e7ba06380b63b778577ddcbf679af8204574d00fbb08bb29",
-  "size": 38445568,
-  "signature": "MEUCIQCLYu/Kv49lqwtQLNVKWpGaN0gj21Jr41ViaRqWgTJLXgIgCcVCSEmzJi5qZFMNdlRhMD4VPM9i5aNYBre05FCDMsI="
+  "version": "1.1.65",
+  "notes": "Đổi tên hiển thị thành LVC Muse V2. Cải thiện thống kê máy trực tuyến (giữ kết nối ổn định).",
+  "url": "data/cdca50fd91d49e4776fc.bin",
+  "sha256": "44262fdc4ad23497729496a9f88a52d1ee5896e7754b224103ff5b9a8e6cf764",
+  "size": 38446592,
+  "signature": "MEQCIBNi/pQA1NygvFS8QY69EJ+tMx2kOVF68QhPCpYcE7owAiA5d6wRYm9a+ju1ndlcf+FZsAd7/jaLpOypRvL/5g/h9w=="
 }
