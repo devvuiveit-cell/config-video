@@ -1,8 +1,8 @@
 {
-  "version": "1.1.65",
-  "notes": "Đổi tên hiển thị thành LVC Muse V2. Cải thiện thống kê máy trực tuyến (giữ kết nối ổn định).",
-  "url": "data/cdca50fd91d49e4776fc.bin",
-  "sha256": "44262fdc4ad23497729496a9f88a52d1ee5896e7754b224103ff5b9a8e6cf764",
-  "size": 38446592,
-  "signature": "MEQCIBNi/pQA1NygvFS8QY69EJ+tMx2kOVF68QhPCpYcE7owAiA5d6wRYm9a+ju1ndlcf+FZsAd7/jaLpOypRvL/5g/h9w=="
+  "version": "1.1.66",
+  "notes": "Video tao dung du thoi luong (het tinh trang dat 30s ma ra clip 10s), siet yeu cau thoi luong. Style co dinh cua kenh tu gop vao o prompt. Tai khoan het luot ngay/tuan tu tat roi toi han tu bat lai. Them nut 'Cach khac phuc' canh tai khoan loi de mo huong dan xu ly. Cai thien hop gan proxy.",
+  "url": "data/98dc0d9dd6829459e98d.bin",
+  "sha256": "70eb1ab1e6320b48b4c4843398a3b01e3ad1ddb4c5778633b9fb6f98914da737",
+  "size": 38448640,
+  "signature": "MEUCIDnNex0ya/5Z8q4FY/Rv3jvDHAYRw8lHFrfPJrkTmIc3AiEAz2pt5cxECwlnS5VqRgVUdZx3m5yI4CwzaET65PvFnTg="
 }
