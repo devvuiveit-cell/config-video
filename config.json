@@ -1,8 +1,8 @@
 {
-  "version": "1.1.67",
-  "notes": "Video tạo xong được lấy về đúng tài khoản, không tạo lại và không nhảy hết tài khoản khi Muse lỗi 502 hoặc rớt mạng; lấy video dài nhanh hơn.",
-  "url": "data/c40560663c18322c1c29.bin",
-  "sha256": "e1532d75703a824d00fbe2aad4efd54714d690a612153b77f4da4d23fb4ff148",
-  "size": 38603264,
-  "signature": "MEQCIBh4c688F6hpgL1yb37+i93ztWlPQttAOepYT76odTY9AiAxO2Z6omy8pTT3Yohh8fOpMENcXErBefzzxYG7jiTRtQ=="
+  "version": "1.1.68",
+  "notes": "Ví & Gói ngay trong tool: xem số dư, nạp tiền bằng chuyển khoản (quét QR tự cộng tiền), xem và mua/gia hạn gói. Thêm Kho nhân vật: lưu tên + ảnh nhân vật, bấm Áp dụng để tự gắn vào các dòng prompt trùng tên. Giao diện đồng bộ hơn trên màn hình nhỏ.",
+  "url": "data/17adbbe3b489630e2f45.bin",
+  "sha256": "a3736f59fc6e2e5eff0926ce51d8c73f56d8a9ad9d1cba4b8c0612f1aed1125e",
+  "size": 39017472,
+  "signature": "MEQCIF3o/YhD+779QY6mqa6t7nLW8IaHgvrtyS4nga1MBrhVAiB8vQTQTijEWlZBkvWGXL9ZHn4T4P/hWBTFkj7gVcfkLg=="
 }
