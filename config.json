@@ -1,8 +1,8 @@
 {
-  "version": "1.1.70",
-  "notes": "",
-  "url": "data/fefe03bb52d1c3372f7c.bin",
-  "sha256": "733ab8dbc73c38e26cc7c214ddbb41411582b38b8ddbb8b875f17edea68989ec",
-  "size": 39290368,
-  "signature": "MEQCIFH8Z71MZ4uvXP0Qw6wkIU+LU16gkCLko/7xmFnNyj5cAiBsUBrR8lEhzL96iB2VDjSPtVEIxQRnPtEhOKY6VTAkrQ=="
+  "version": "1.1.71",
+  "notes": "Thêm tham chiếu video và âm thanh khi tạo video: đính clip/nhạc mẫu 2-15 giây để video bám theo chuyển động và tiếng mẫu (có nút Hướng dẫn ngay cạnh). Tăng giới hạn ảnh tham chiếu mỗi dòng từ 6 lên 20.",
+  "url": "data/3aae37967fa408bbf83c.bin",
+  "sha256": "24485f83fe38ebed882fac14b22323cf31660502bb273890893fbe50d85b9724",
+  "size": 39401472,
+  "signature": "MEUCIQC9nnLfH/wP2YYDRkmBcdzrWFyhp9xGwAg2Enuh0Q5GNAIgOK5RzCvmNYlLxHI9danWJg2p1FuFAFFQFgZJBCy98vA="
 }
