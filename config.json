@@ -1,8 +1,8 @@
 {
-  "version": "1.1.69",
-  "notes": "An toàn dữ liệu khi tắt máy đột ngột (không mất tài khoản/kịch bản) + nút 'Cách khắc phục' nhiều lỗi tạo video + mục 'Hướng dẫn sử dụng'",
-  "url": "data/9561d555b8abafacb080.bin",
-  "sha256": "f77b1e8ad2780b30ef809c87d9eb321b77580142837db82ee1f591dcb5765656",
-  "size": 39090688,
-  "signature": "MEYCIQCESYGjwASa4hJ7kAuFTmIIARo1z2u4DNTJQYT2KJudwwIhALNhhXN+CocrlrmYbsdnzesRjeIP9xRf3w68eISVtzki"
+  "version": "1.1.70",
+  "notes": "",
+  "url": "data/fefe03bb52d1c3372f7c.bin",
+  "sha256": "733ab8dbc73c38e26cc7c214ddbb41411582b38b8ddbb8b875f17edea68989ec",
+  "size": 39290368,
+  "signature": "MEQCIFH8Z71MZ4uvXP0Qw6wkIU+LU16gkCLko/7xmFnNyj5cAiBsUBrR8lEhzL96iB2VDjSPtVEIxQRnPtEhOKY6VTAkrQ=="
 }
