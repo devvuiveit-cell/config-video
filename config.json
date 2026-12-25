@@ -1,8 +1,8 @@
 {
-  "version": "1.1.72",
-  "notes": "Nang cap MCP/API cho AI agent (Claude Code/Cursor): gui anh/video/am thanh tham chieu bang duong dan file tren may (khoi upload truoc); them tool file_upload; video_status tra them filePath (duong dan ket qua tren may); ghi ro tham so duration/ratio; them tool job_cancel + nut Huy job trong Kho API; accounts_list hien them trang thai bat/dang nghi.",
-  "url": "data/427f93b12440f0c13dc0.bin",
-  "sha256": "79194dc39ea3a5d61f2ad47853d2ede9d269a9491a2ed459b220caa8e372f70a",
-  "size": 39782400,
-  "signature": "MEQCIGs+Oghew94Xx66Uha/8Fbg/tjUzAPc91jef6MzaQNn3AiB9zM4Gkiq/+PcAxBjuRi8D42/JIVu5WH1t5W5FXn5vug=="
+  "version": "1.1.73",
+  "notes": "- Đính giọng / video / âm thanh tham chiếu ÁP CHUNG cho cả loạt ở Thêm",
+  "url": "data/8633ec46b3583fc6d3c3.bin",
+  "sha256": "46f5764899bc90828c491aa0b2386dda445b64ab2214ef1490363f3f7b08835a",
+  "size": 39814656,
+  "signature": "MEYCIQDEzv1xMFg20JKFgwt4tivW7gmx3VWZfz7nLxdssan6jAIhAOaUYkZh28v0NVTd0xy9D5lLpTDwrmbGaruzaeFICywd"
 }
