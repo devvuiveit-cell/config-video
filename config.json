@@ -1,8 +1,8 @@
 {
-  "version": "1.1.71",
-  "notes": "Thêm tham chiếu video và âm thanh khi tạo video: đính clip/nhạc mẫu 2-15 giây để video bám theo chuyển động và tiếng mẫu (có nút Hướng dẫn ngay cạnh). Tăng giới hạn ảnh tham chiếu mỗi dòng từ 6 lên 20.",
-  "url": "data/3aae37967fa408bbf83c.bin",
-  "sha256": "24485f83fe38ebed882fac14b22323cf31660502bb273890893fbe50d85b9724",
-  "size": 39401472,
-  "signature": "MEUCIQC9nnLfH/wP2YYDRkmBcdzrWFyhp9xGwAg2Enuh0Q5GNAIgOK5RzCvmNYlLxHI9danWJg2p1FuFAFFQFgZJBCy98vA="
+  "version": "1.1.72",
+  "notes": "Nang cap MCP/API cho AI agent (Claude Code/Cursor): gui anh/video/am thanh tham chieu bang duong dan file tren may (khoi upload truoc); them tool file_upload; video_status tra them filePath (duong dan ket qua tren may); ghi ro tham so duration/ratio; them tool job_cancel + nut Huy job trong Kho API; accounts_list hien them trang thai bat/dang nghi.",
+  "url": "data/427f93b12440f0c13dc0.bin",
+  "sha256": "79194dc39ea3a5d61f2ad47853d2ede9d269a9491a2ed459b220caa8e372f70a",
+  "size": 39782400,
+  "signature": "MEQCIGs+Oghew94Xx66Uha/8Fbg/tjUzAPc91jef6MzaQNn3AiB9zM4Gkiq/+PcAxBjuRi8D42/JIVu5WH1t5W5FXn5vug=="
 }
