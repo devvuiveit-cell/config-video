@@ -1,8 +1,8 @@
 {
-  "version": "1.1.77",
-  "notes": "Tài khoản hết lượt tuần tự bật lại đúng ngày Muse hồi lượt; kho mẫu Workflow có ảnh bìa.",
-  "url": "data/0ec0d093d7c738263946.bin",
-  "sha256": "de9636acb160de3031f536a45ff3b348ee96737836d286de832c082001f59e9d",
-  "size": 40726528,
-  "signature": "MEYCIQC8ICdwV2Sp3i9JpnT1YIFksSPbFK1aWPesjpGJrapwXwIhAOl8goq90CghbDg6gXGJaRzPKA7jaMo7NtaB1VXpiMYS"
+  "version": "1.1.78",
+  "notes": "Tab Thay thế: video dài tự cắt đoạn 10 giây rồi nối lại để bám sát video gốc; thêm thời lượng Bằng video gốc; thêm video vào tab đang mở; hộp thoại sửa dòng riêng.",
+  "url": "data/c34949d9954ba4866399.bin",
+  "sha256": "37d4b83dc72e8cea8dc89947417a4c91e3cc1f58fcaf6fb6077d5aacebbb70ee",
+  "size": 40732160,
+  "signature": "MEUCIQDVm7peESvlwgwU4nKGyLFUtTKp16Y6qyhhlARwyAGZiQIgZb9Zyt6Fq00Vizf4MD2PVg5gGcAHJWU1GvQP4GcNHl4="
 }
