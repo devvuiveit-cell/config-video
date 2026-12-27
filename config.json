@@ -1,8 +1,8 @@
 {
-  "version": "1.1.76",
-  "notes": "Video và âm thanh tham chiếu nay nhận tới 60 giây (trước là 15 giây). Tab Thay thế: video nguồn tới 30 giây dùng nguyên một mạch, dài hơn tự cắt và nối (tới 60 giây). Workflow: thêm kho mẫu 3 phim dựng sẵn (drama, MV ca nhạc, phim quái vật).",
-  "url": "data/1610d6a0916b653ae0f7.bin",
-  "sha256": "58f4f48cd4fe767b755c8d94a33152798f9566db7ce8dcc758d158abb49598ad",
-  "size": 40504832,
-  "signature": "MEUCIBpRX/l1x9z+Uyi3u/XxhgFRM8JWiL24RbpfFrlsSR9qAiEAuQ33u6KfoAG49xbNXgn6O+ch6/1WEt0b75JzNQwLpac="
+  "version": "1.1.77",
+  "notes": "Tài khoản hết lượt tuần tự bật lại đúng ngày Muse hồi lượt; kho mẫu Workflow có ảnh bìa.",
+  "url": "data/0ec0d093d7c738263946.bin",
+  "sha256": "de9636acb160de3031f536a45ff3b348ee96737836d286de832c082001f59e9d",
+  "size": 40726528,
+  "signature": "MEYCIQC8ICdwV2Sp3i9JpnT1YIFksSPbFK1aWPesjpGJrapwXwIhAOl8goq90CghbDg6gXGJaRzPKA7jaMo7NtaB1VXpiMYS"
 }
