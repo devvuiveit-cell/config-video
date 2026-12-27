@@ -1,8 +1,8 @@
 {
-  "version": "1.1.74",
-  "notes": "Thêm tab Thay",
-  "url": "data/dc1b8537bb26f74d24a1.bin",
-  "sha256": "ef74368e3efa2da4088d9ed2765f77df79f0310e29364feb6cd22a74d837459d",
-  "size": 39977472,
-  "signature": "MEQCIDH3z7qOwOjIOyOR9lDZdWqZi+cx608lWWEW2Hk/lBSdAiBMycBWee6H+/Iddd6AcpnIS2WFNWy0oCSq7lmn++DyNA=="
+  "version": "1.1.75",
+  "notes": "Tab mới Workflow (gói Ultra): kéo thả node nối thành dây chuyền làm phim - 17 loại node, lấy frame cuối nối cảnh, node Lưu video về thư mục máy, nhiều workflow dạng tab. LVC Agent dựng workflow giúp bạn qua trò chuyện. Thay thế: hỗ trợ thay tới 4 người trong một video.",
+  "url": "data/6c4c59c1a1399fe3a75a.bin",
+  "sha256": "c89a7d617f776cda8185edb276aafd5060a94528d602d022e4e6479eff1f0898",
+  "size": 40556544,
+  "signature": "MEQCIBtfogWcxeirkTzxl96xE1y1qr6IOY7pPniUhlTr0f0PAiAYN2xBtX7C9tgtOexI8p/ktC00ZL6RP+7oOykZeSiXIQ=="
 }
