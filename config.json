@@ -1,8 +1,8 @@
 {
-  "version": "1.1.78",
-  "notes": "Tab Thay thế: video dài tự cắt đoạn 10 giây rồi nối lại để bám sát video gốc; thêm thời lượng Bằng video gốc; thêm video vào tab đang mở; hộp thoại sửa dòng riêng.",
-  "url": "data/c34949d9954ba4866399.bin",
-  "sha256": "37d4b83dc72e8cea8dc89947417a4c91e3cc1f58fcaf6fb6077d5aacebbb70ee",
-  "size": 40732160,
-  "signature": "MEUCIQDVm7peESvlwgwU4nKGyLFUtTKp16Y6qyhhlARwyAGZiQIgZb9Zyt6Fq00Vizf4MD2PVg5gGcAHJWU1GvQP4GcNHl4="
+  "version": "1.1.79",
+  "notes": "Tab Thay thế và Workflow mở cho mọi gói (đang hoàn thiện, có thể chưa ổn định).",
+  "url": "data/682ac4bca1cf039e5b56.bin",
+  "sha256": "8b8c340bb8bb517cf6b28394674a76bb69d8c1c600bfe70aa0aaa1d57fecd73c",
+  "size": 40737280,
+  "signature": "MEYCIQDEB0/xFTU5RtUClVLze6RbRTWG6JAAHLxx39hwk+U/XwIhAMzmfQVE6sBRQVJlu4n7saDCP2clnvDNB6d5/kzyLHFp"
 }
