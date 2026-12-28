@@ -1,8 +1,8 @@
 {
-  "version": "1.1.79",
-  "notes": "Tab Thay thế và Workflow mở cho mọi gói (đang hoàn thiện, có thể chưa ổn định).",
-  "url": "data/682ac4bca1cf039e5b56.bin",
-  "sha256": "8b8c340bb8bb517cf6b28394674a76bb69d8c1c600bfe70aa0aaa1d57fecd73c",
-  "size": 40737280,
-  "signature": "MEYCIQDEB0/xFTU5RtUClVLze6RbRTWG6JAAHLxx39hwk+U/XwIhAMzmfQVE6sBRQVJlu4n7saDCP2clnvDNB6d5/kzyLHFp"
+  "version": "1.1.80",
+  "notes": "Hiện nhãn Đang dùng proxy từ kho ở tab Tài khoản và Tạo Ảnh/Video khi kho proxy đang bật; hướng dẫn mới cho Workflow, Thay thế và Proxy.",
+  "url": "data/9ad48458dfb2335e22d3.bin",
+  "sha256": "59e12957b90b2e02bccee3903793d72e9e18b174f93dba897ad17d683dbb268f",
+  "size": 40738816,
+  "signature": "MEUCIQCFmJ0dzhCPqYCZhC+SnsSrzPflvIlHrfR3vSXAMXEDtwIgU4WE2ifxWCtv9qCt91HE1yAxNBIeBPkozBflS9Va/Vg="
 }
