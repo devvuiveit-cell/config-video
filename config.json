@@ -1,8 +1,8 @@
 {
-  "version": "1.1.80",
-  "notes": "Hiện nhãn Đang dùng proxy từ kho ở tab Tài khoản và Tạo Ảnh/Video khi kho proxy đang bật; hướng dẫn mới cho Workflow, Thay thế và Proxy.",
-  "url": "data/9ad48458dfb2335e22d3.bin",
-  "sha256": "59e12957b90b2e02bccee3903793d72e9e18b174f93dba897ad17d683dbb268f",
-  "size": 40738816,
-  "signature": "MEUCIQCFmJ0dzhCPqYCZhC+SnsSrzPflvIlHrfR3vSXAMXEDtwIgU4WE2ifxWCtv9qCt91HE1yAxNBIeBPkozBflS9Va/Vg="
+  "version": "1.1.81",
+  "notes": "Kiểm tra và đăng nhập nhiều tài khoản không còn bị ngắt giữa chừng, thêm Nhật ký tài khoản, sửa tab Kịch bản → Video, thêm nút Hướng dẫn ở mọi tab",
+  "url": "data/0d2b16ce8d3abd3173b6.bin",
+  "sha256": "20891af6943cb5a2a6295994c9195923a7b2a34653262e1a804cfc063d6bead9",
+  "size": 40830464,
+  "signature": "MEQCIFaHXorY7NExcaNKApsi/vXwBbTYtbjKyq5641skp41oAiArvVcL9DKEdJIqXICzh6z9MW/mcoQeJ9uPg7461QphTg=="
 }
