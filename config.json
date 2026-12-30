@@ -1,8 +1,8 @@
 {
-  "version": "1.1.83",
-  "notes": "Đăng nhập tự động (OTP) chạy được qua proxy chậm, hết lỗi Trang tải quá 20s chưa xong. Đăng nhập chưa được thì ghi rõ lý do hơn.",
-  "url": "data/63080278d6581f095bc5.bin",
-  "sha256": "41add89827f341ee830b269a0ab6dcc5b29ff4fc3729a5e331f0d8ffbb1a475d",
-  "size": 41001472,
-  "signature": "MEUCIQDXqTsw41im7kyDVRGE1/vMC03RSPrQOvp/XUXaLRMghgIgPGcJZVcebABwBqnP4bbBCiWWe2TUZQ2mohoBKvEs3i0="
+  "version": "1.1.84",
+  "notes": "Đăng nhập tự động nhiều tài khoản cùng lúc: cửa sổ Chrome che nhau hoặc thu nhỏ vẫn điền được, không còn đứng im ở ô email.",
+  "url": "data/ea2d97ea1dd1401c6c5b.bin",
+  "sha256": "26b72ab993185a3294daf176b81d42ba98578861e071e3c052de47f85d26a848",
+  "size": 40965632,
+  "signature": "MEUCIQCPBW/6Ms0MFgu/X4sag80fc04nYYKUxh423titYJwEFgIgCkiQeiZ7pB3ayE8Zct9xueDAG4Xx3mWRE+oJ9qeDVJQ="
 }
