@@ -1,8 +1,8 @@
 {
-  "version": "1.1.81",
-  "notes": "Kiểm tra và đăng nhập nhiều tài khoản không còn bị ngắt giữa chừng, thêm Nhật ký tài khoản, sửa tab Kịch bản → Video, thêm nút Hướng dẫn ở mọi tab",
-  "url": "data/0d2b16ce8d3abd3173b6.bin",
-  "sha256": "20891af6943cb5a2a6295994c9195923a7b2a34653262e1a804cfc063d6bead9",
-  "size": 40830464,
-  "signature": "MEQCIFaHXorY7NExcaNKApsi/vXwBbTYtbjKyq5641skp41oAiArvVcL9DKEdJIqXICzh6z9MW/mcoQeJ9uPg7461QphTg=="
+  "version": "1.1.82",
+  "notes": "Thêm tài khoản chỉ có email tempmail, chưa cần cookie, dán được nhiều dòng. Gán, đổi hoặc gỡ proxy không còn tự kiểm phiên. Phụ đề: Tạo lại chỉ làm lại đúng cảnh đã chọn, Chạy tất cả cảnh chờ chạy đúng. Kịch bản: xoá dự án đang chạy thì dừng tạo luôn. Video Aff: 45 và 60 giây ra đủ thời lượng. Kho nhân vật: áp dụng nhiều lần không trùng ảnh.",
+  "url": "data/eb7181c29006a0f800d2.bin",
+  "sha256": "6537ba110706437bd568d1c8d050e2fc4dc7dadcd0e09977eeafbc49129ce5fd",
+  "size": 40969728,
+  "signature": "MEQCIEMrw6rr9aFjXt0ZG0tre1fcZRsmx9fu+HzW7TmIKxnZAiBW/5T7lMy9rcuHSusGhuNNS9os4D5NWsH+8YaX49qunQ=="
 }
