@@ -1,8 +1,8 @@
 {
-  "version": "1.1.84",
-  "notes": "Đăng nhập tự động nhiều tài khoản cùng lúc: cửa sổ Chrome che nhau hoặc thu nhỏ vẫn điền được, không còn đứng im ở ô email.",
-  "url": "data/ea2d97ea1dd1401c6c5b.bin",
-  "sha256": "26b72ab993185a3294daf176b81d42ba98578861e071e3c052de47f85d26a848",
-  "size": 40965632,
-  "signature": "MEUCIQCPBW/6Ms0MFgu/X4sag80fc04nYYKUxh423titYJwEFgIgCkiQeiZ7pB3ayE8Zct9xueDAG4Xx3mWRE+oJ9qeDVJQ="
+  "version": "1.1.85",
+  "notes": "Tài khoản hết lượt tuần: nhận ra cả khi Muse báo bằng tiếng Việt, cho nghỉ ngay và chuyển sang tài khoản khác; bấm Kiểm tra không còn đưa về Sống. Đăng nhập tool ổn định hơn khi mạng chập chờn.",
+  "url": "data/61645b002a34f82fb250.bin",
+  "sha256": "a4136e253b0f8268b10f7219eb583740319784660155f3fcafed7d47c56fbfe5",
+  "size": 41077760,
+  "signature": "MEQCIFOa+2oHtO6jzQtLzD6cKYEZEe8+F1IvvvxS1v+loGCaAiAqpVnPNh8VNcQjlInuXdCHobUpJpnpkA6e81uKsllSTg=="
 }
