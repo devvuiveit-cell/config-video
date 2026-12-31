@@ -1,8 +1,8 @@
 {
-  "version": "1.1.86",
-  "notes": "Video Aff tự đổi tài khoản khi hết lượt, có ô chọn tài khoản. Tài khoản hết lượt không còn bị chạy lại và không giữ chỗ của tài khoản khác. Thêm bộ lọc Đang chờ.",
-  "url": "data/b045eeb3638c5b7b5df6.bin",
-  "sha256": "3dc2c71b4a20cd3e5a31cfdbdf9b522961f08438cb2383284d404256a37e63fa",
-  "size": 41047552,
-  "signature": "MEUCIBpENgLv1bYCjIGoIgZXgEloB7XP6N4YpsQ0qHBWkwZ+AiEA/wjyYaM0osbyVb/d2RaTf/Ozv9uEQkdJh6kYTSfzdfc="
+  "version": "1.1.87",
+  "notes": "Them tai khoan kem proxy, them nhanh roi dang nhap sau, xoa va dong trinh duyet hang loat nhanh hon.",
+  "url": "data/7728737a078079ad0663.bin",
+  "sha256": "0611c1441a831859883b6889f62b8f1a20032c636f3f66238adba2b49351dfa1",
+  "size": 41102336,
+  "signature": "MEUCIQCBqTyhVAfuUjxQ0hTF0cZKSi81SRk6wFQZfCjRdb9aKAIgC/NUx/oHajwCxIXC7Ntqu71nrPjR9cOcjUOsHuBHbGA="
 }
