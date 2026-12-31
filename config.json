@@ -1,8 +1,8 @@
 {
-  "version": "1.1.85",
-  "notes": "Tài khoản hết lượt tuần: nhận ra cả khi Muse báo bằng tiếng Việt, cho nghỉ ngay và chuyển sang tài khoản khác; bấm Kiểm tra không còn đưa về Sống. Đăng nhập tool ổn định hơn khi mạng chập chờn.",
-  "url": "data/61645b002a34f82fb250.bin",
-  "sha256": "a4136e253b0f8268b10f7219eb583740319784660155f3fcafed7d47c56fbfe5",
-  "size": 41077760,
-  "signature": "MEQCIFOa+2oHtO6jzQtLzD6cKYEZEe8+F1IvvvxS1v+loGCaAiAqpVnPNh8VNcQjlInuXdCHobUpJpnpkA6e81uKsllSTg=="
+  "version": "1.1.86",
+  "notes": "Video Aff tự đổi tài khoản khi hết lượt, có ô chọn tài khoản. Tài khoản hết lượt không còn bị chạy lại và không giữ chỗ của tài khoản khác. Thêm bộ lọc Đang chờ.",
+  "url": "data/b045eeb3638c5b7b5df6.bin",
+  "sha256": "3dc2c71b4a20cd3e5a31cfdbdf9b522961f08438cb2383284d404256a37e63fa",
+  "size": 41047552,
+  "signature": "MEUCIBpENgLv1bYCjIGoIgZXgEloB7XP6N4YpsQ0qHBWkwZ+AiEA/wjyYaM0osbyVb/d2RaTf/Ozv9uEQkdJh6kYTSfzdfc="
 }
