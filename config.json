@@ -1,8 +1,8 @@
 {
-  "version": "1.1.87",
-  "notes": "Them tai khoan kem proxy, them nhanh roi dang nhap sau, xoa va dong trinh duyet hang loat nhanh hon.",
-  "url": "data/7728737a078079ad0663.bin",
-  "sha256": "0611c1441a831859883b6889f62b8f1a20032c636f3f66238adba2b49351dfa1",
-  "size": 41102336,
-  "signature": "MEUCIQCBqTyhVAfuUjxQ0hTF0cZKSi81SRk6wFQZfCjRdb9aKAIgC/NUx/oHajwCxIXC7Ntqu71nrPjR9cOcjUOsHuBHbGA="
+  "version": "1.1.88",
+  "notes": "Đăng nhập hàng loạt chạy hết tài khoản đã chọn và ghi rõ kết quả từng tài khoản; nhãn Muse xác minh kèm nút Tự xác minh; tự thử lại khi Muse báo lỗi thoáng qua; thêm 2 bài hướng dẫn khắc phục.",
+  "url": "data/0e5146eaad3f1052b125.bin",
+  "sha256": "176f50699112a0ada6763f238e60b1105039f5fbba9682d24e9da4a701bbfadb",
+  "size": 41250816,
+  "signature": "MEQCIA9NTCfbHrpTXaujXcWj11BNy1ZsH2KQMGpWwcq47W7GAiBG7nIYx5qGPkTEtsScpezzXEDWmmZHl3F59h7BKn20YQ=="
 }
