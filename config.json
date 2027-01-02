@@ -1,8 +1,8 @@
 {
-  "version": "1.1.88",
-  "notes": "Đăng nhập hàng loạt chạy hết tài khoản đã chọn và ghi rõ kết quả từng tài khoản; nhãn Muse xác minh kèm nút Tự xác minh; tự thử lại khi Muse báo lỗi thoáng qua; thêm 2 bài hướng dẫn khắc phục.",
-  "url": "data/0e5146eaad3f1052b125.bin",
-  "sha256": "176f50699112a0ada6763f238e60b1105039f5fbba9682d24e9da4a701bbfadb",
-  "size": 41250816,
-  "signature": "MEQCIA9NTCfbHrpTXaujXcWj11BNy1ZsH2KQMGpWwcq47W7GAiBG7nIYx5qGPkTEtsScpezzXEDWmmZHl3F59h7BKn20YQ=="
+  "version": "1.1.89",
+  "notes": "Nạp nhiều file prompt cùng lúc: chọn mỗi file 1 prompt hoặc mỗi dòng 1 prompt. Cài đặt số luồng viết lại dễ hiểu hơn, số mặc định nhẹ máy hơn. Sửa nút Mở thư mục lưu báo lỗi.",
+  "url": "data/4f7cc33b677f6218f3ad.bin",
+  "sha256": "7095d3bc1558cfb4c6bd62fee24d54e8be40390a6312d73b61367f92960ee4cd",
+  "size": 41254912,
+  "signature": "MEUCIDbVDrMbq6pJ20X1U0GO1KuXoj8aOm0vmytMtdIWjc/CAiEA71rVdqXzj33M5XzgCJ7G6ILPcv4B6rVJ0ix4CGvfcfo="
 }
