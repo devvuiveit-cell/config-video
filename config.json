@@ -1,8 +1,8 @@
 {
-  "version": "1.1.90",
-  "notes": "Lấy mã OTP mới nhất và xem hộp thư tài khoản ngay trong tool (chuột phải vào tài khoản → Mail & OTP). Tool chờ cả tab Kịch bản và Video Aff chạy xong rồi mới tự cập nhật.",
-  "url": "data/3a349057cc21721e8390.bin",
-  "sha256": "d438c4ff3adfcc8135638118ab08f31047ccc2c0203271e9984ad06c9ce89cbe",
-  "size": 41328640,
-  "signature": "MEYCIQD7AkjshIcDuDa1c8wTTexwQaZFQHXK+fkjLB5yNh1wGAIhAP7SWyt6D8I1/0683KAIeN+LXfhVuYCH8CKx7vENrbjO"
+  "version": "1.1.91",
+  "notes": "Nút Sinh prompt: 1 prompt mẫu ra tới 100 prompt mới, đổi bối cảnh hoặc nhân vật, chọn được ngôn ngữ. Muse viết dài không còn bị cắt ngang.",
+  "url": "data/6b4610887cc99e23f23e.bin",
+  "sha256": "5270a4e44f963d1b9121bf76a61171e8a0a174618c57c193f3cfcc241b79ec48",
+  "size": 41599488,
+  "signature": "MEQCIFuhjSWLt8UnfRfnoeLNdvA08IC9ClyxSgg4OGOst8/qAiBbRPzWHhiLDo9+rvaid0l47mHqGKCwnDoQuuyZUTHMbA=="
 }
